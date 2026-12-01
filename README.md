@@ -6,3 +6,4 @@ DMM 生成AI CAMP デザインゼミの最終課題として作った、架空�
 - 公開ページ：https://skillupjango-ux.github.io/paon-univ-recruit/
 - 構成：`index.html`／`css/style.css`／`js/main.js`／`images/`
 - 画像はすべて生成 AI で作成しました
+- ファーストビューは写真1枚を CSS でゆっくり拡大しています（動画は使っていません）
